@@ -17,7 +17,7 @@
   "creation_year": 2026,
   "integrity": {
     "algorithm": "hmac-sha256",
-    "signature": "ec86b619792299caaa9738ca3ee868dc6ab33d8743dcfb1071c44bf46603766c"
+    "signature": "895cda0eb08c458b10c4cd5e4814a4f5eeae60274b2378cda6e0f03586f2da38"
   },
   "managed_by": "InditexTech CI governance",
   "managed_paths": {
@@ -36,7 +36,7 @@
     ".github/workflows/pr-verify.yml": "5628d1d93c09cb761602fcfc3857c325e2dc542cadc159a1edad58d1818d0de0",
     ".github/workflows/push-verify.yml": "643f6905fa30284af4a2eabac752293b2e785a5e82449bb6d97950624386829c",
     ".github/workflows/scorecard-analysis.yml": "b45c2a0f87801796cefb4363d9f1414891b0734bc07de3f50d4a880e22faea10",
-    ".github/workflows/sync-to-develop.yml": "2f80696aeb3aa35a47944535539ca1887a8cea0cf11dd62e1a103497aa395acc",
+    ".github/workflows/sync-to-develop.yml": "7921fda10406d9a76ea87a95c1eb2809baa8a842bdcdc618af2e4d1df4945794",
     "CODE_OF_CONDUCT.md": "ce1e7a8f68a7917d48c03f9f7aae5529367f73af0e959276e889d33ea1e8d4ab",
     "SECURITY.md": "0ee7a3356bc3a1c7649e3b7a6a9012b0608011be2b1ff8d106ad02c8950bab25",
     "repolinter.json": "0efb305c47a63f03c488a34906fc2d5471c84145c2ff553f2aacf3a41b92e1a1"
@@ -54,7 +54,7 @@
   "retained_paths": {},
   "schema_version": 2,
   "source_digests": {
-    "base": "2f0bc2faf1cf9cdbed2d40689f38049c267279695c3d0c70e2f758d47b9e2e2e",
+    "base": "a2a74f2d0fa08d5ee4e6571ba771d32625fd68ee8000a80c47d9e6a3a8c9acb2",
     "node": "cb280fde7060a6fd55748e903e3c38e54eb9275804566f30cda61a8eed6ec0a1"
   }
 }
